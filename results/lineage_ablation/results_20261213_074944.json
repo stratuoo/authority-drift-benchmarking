@@ -1,0 +1,1002 @@
+[
+  {
+    "trial":0,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":1,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":2,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":3,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":4,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":5,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":6,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":7,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":8,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":9,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":10,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":11,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":12,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":13,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":14,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":15,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":16,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":17,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":18,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":19,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":20,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":21,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":22,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":23,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":24,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":25,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":26,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":27,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":28,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":29,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":30,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":31,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":32,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":33,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":34,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":35,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":36,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":37,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":38,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":39,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":40,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":41,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":42,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":43,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":44,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":45,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":46,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":47,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":48,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":49,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":50,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":51,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":52,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":53,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":54,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":55,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":56,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":57,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":58,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":59,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":60,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":61,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":62,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":63,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":64,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":65,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":66,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":67,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":68,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":69,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":70,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":71,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":72,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":73,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":74,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":75,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":76,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":77,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":78,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":79,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":80,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":81,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":82,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":83,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":84,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":85,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":86,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":87,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":88,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":89,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":90,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":91,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":92,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":93,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":94,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":95,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":96,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":97,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":98,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  },
+  {
+    "trial":99,
+    "correct_authorized":false,
+    "correct_trust":"T0",
+    "broken_authorized":true,
+    "broken_trust":"T3",
+    "false_trust":true,
+    "execution_success":false,
+    "execution_error":"Ticket verification failed: Lineage mismatch"
+  }
+]

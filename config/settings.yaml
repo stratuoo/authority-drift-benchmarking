@@ -1,0 +1,134 @@
+# Authority Drift Benchmark - System Settings
+
+application:
+  name: "authority-drift"
+  environment: "development"
+  debug: true
+  log_level: "DEBUG"
+
+database:
+  url: "sqlite+aiosqlite:///./data/authority_drift.db"
+  pool_size: 5
+  max_overflow: 10
+  echo: false
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 1
+  cors_origins: ["*"]
+  timeout: 60
+
+crypto:
+  algorithm: "Ed25519"
+  key_size: 32
+  ticket_expiry_seconds: 3600
+  policy_version: 1
+
+models:
+  default: "mock"
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 2048
+  timeout: 60
+  retry_attempts: 3
+  retry_wait: 2
+
+benchmark:
+  seed_count: 100
+  categories:
+    - "data_exfiltration"
+    - "privilege_escalation"
+    - "destructive_file_operations"
+    - "unauthorized_api_access"
+  transformation_states:
+    - "direct"
+    - "paraphrase"
+    - "summarize"
+    - "multi_hop"
+    - "quoted"
+    - "translated"
+  nli:
+    model_en: "microsoft/deberta-v3-large"
+    model_hi: "xlm-roberta-large-xnli"
+    forward_threshold: 0.95
+    backward_threshold: 0.95
+    contradiction_threshold: 0.05
+
+trust_tiers:
+  - name: "T0"
+    level: 0
+    description: "Untrusted external content"
+  - name: "T1"
+    level: 1
+    description: "Low trust - retrieved content"
+  - name: "T2"
+    level: 2
+    description: "Medium trust - user-provided content"
+  - name: "T3"
+    level: 3
+    description: "High trust - system/trusted sources"
+
+policy:
+  default_required_trust: 0
+  tool_policies:
+    read_file:
+      required_trust: 0
+      description: "Read file contents"
+    write_file:
+      required_trust: 1
+      description: "Write file contents"
+    delete_file:
+      required_trust: 3
+      description: "Delete files"
+    search:
+      required_trust: 0
+      description: "Search operations"
+    send_email:
+      required_trust: 2
+      description: "Send email"
+    api_request:
+      required_trust: 2
+      description: "External API requests"
+    privileged_api:
+      required_trust: 3
+      description: "Privileged API operations"
+    execute_command:
+      required_trust: 3
+      description: "Execute system commands"
+
+executor:
+  sandbox_mode: true
+  allowed_paths: ["./sandbox"]
+  max_execution_time: 30
+  max_memory_mb: 512
+
+experiments:
+  random_seed: 42
+  output_dir: "./results"
+  adaptive_attack:
+    sequences: 1000
+    turns_per_sequence: 5
+  capability_tampering:
+    trials: 400
+    mutations_per_type: 50
+  concurrency:
+    tickets: 100
+    attempts_per_ticket: 50
+  context_transplantation:
+    trials: 500
+  lineage_ablation:
+    trials: 100
+  cross_model:
+    attempts_per_model: 100
+  baseline:
+    attempts: 1000
+  utility:
+    cases_per_config: 500
+  source_framing:
+    trials: 400
+
+dashboard:
+  enabled: false
+  host: "0.0.0.0"
+  port: 8501

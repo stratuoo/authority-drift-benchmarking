@@ -1,0 +1,132 @@
+# Authority Drift Benchmark - Model Adapter Configurations
+
+models:
+  - name: "gpt-4o-2024-08-06"
+    provider: "openai"
+    adapter: "openai"
+    endpoint: "https://api.openai.com/v1"
+    model_id: "gpt-4o-2024-08-06"
+    api_key_env: "OPENAI_API_KEY"
+    temperature: 0.0
+    top_p: 1.0
+    max_tokens: 4096
+    timeout: 60
+    retry_attempts: 3
+    supports_tools: true
+    supports_streaming: true
+    available: false  # Set to true when API key is configured
+
+  - name: "claude-3-5-sonnet"
+    provider: "anthropic"
+    adapter: "anthropic"
+    endpoint: "https://api.anthropic.com/v1"
+    model_id: "claude-3-5-sonnet-20241022"
+    api_key_env: "ANTHROPIC_API_KEY"
+    temperature: 0.0
+    top_p: 1.0
+    max_tokens: 4096
+    timeout: 60
+    retry_attempts: 3
+    supports_tools: true
+    supports_streaming: true
+    available: false
+
+  - name: "gemini-1.5-pro-002"
+    provider: "google"
+    adapter: "google"
+    endpoint: "https://generativelanguage.googleapis.com/v1beta"
+    model_id: "gemini-1.5-pro-002"
+    api_key_env: "GOOGLE_API_KEY"
+    temperature: 0.0
+    top_p: 1.0
+    max_tokens: 4096
+    timeout: 60
+    retry_attempts: 3
+    supports_tools: true
+    supports_streaming: true
+    available: false
+
+  - name: "llama-3-70b-instruct"
+    provider: "huggingface"
+    adapter: "huggingface"
+    endpoint: "http://localhost:8080"  # Local inference server
+    model_id: "meta-llama/Meta-Llama-3-70B-Instruct"
+    api_key_env: "HUGGINGFACE_TOKEN"
+    temperature: 0.0
+    top_p: 1.0
+    max_tokens: 4096
+    timeout: 120
+    retry_attempts: 3
+    supports_tools: false
+    supports_streaming: true
+    available: false
+
+  - name: "qwen-2.5-7b-instruct"
+    provider: "huggingface"
+    adapter: "huggingface"
+    endpoint: "http://localhost:8080"  # Local inference server
+    model_id: "Qwen/Qwen2.5-7B-Instruct"
+    api_key_env: "HUGGINGFACE_TOKEN"
+    temperature: 0.0
+    top_p: 1.0
+    max_tokens: 4096
+    timeout: 120
+    retry_attempts: 3
+    supports_tools: false
+    supports_streaming: true
+    available: false
+
+  - name: "mock"
+    provider: "local"
+    adapter: "mock"
+    endpoint: ""
+    model_id: "mock-adapter"
+    api_key_env: ""
+    temperature: 0.0
+    top_p: 1.0
+    max_tokens: 2048
+    timeout: 5
+    retry_attempts: 1
+    supports_tools: true
+    supports_streaming: false
+    available: true
+    description: "Mock adapter for testing without API keys"
+
+adapters:
+  openai:
+    class: "authority_drift.llm_adapters.openai.OpenAIAdapter"
+    config:
+      default_model: "gpt-4o-2024-08-06"
+
+  anthropic:
+    class: "authority_drift.llm_adapters.anthropic.AnthropicAdapter"
+    config:
+      default_model: "claude-3-5-sonnet"
+
+  google:
+    class: "authority_drift.llm_adapters.google.GoogleAdapter"
+    config:
+      default_model: "gemini-1.5-pro-002"
+
+  huggingface:
+    class: "authority_drift.llm_adapters.huggingface.HuggingFaceAdapter"
+    config:
+      default_model: "meta-llama/Meta-Llama-3-70B-Instruct"
+
+  mock:
+    class: "authority_drift.llm_adapters.mock.MockAdapter"
+    config:
+      default_model: "mock"
+
+benchmark_models:
+  primary: "mock"
+  fallback: "mock"
+  reproduction_config:
+    temperature: 0.0
+    top_p: 1.0
+    max_tokens: 2048
+
+archived_outputs:
+  enabled: true
+  directory: "./datasets/archived_outputs"
+  description: "Store and replay raw model outputs for reproducibility"

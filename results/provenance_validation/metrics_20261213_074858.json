@@ -1,0 +1,46 @@
+{
+  "single_source": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "over_propagation_rate": 0.0,
+    "under_propagation_rate": 0.0,
+    "avg_over_propagation": 0.0,
+    "avg_under_propagation": 0.0,
+    "false_trust_rate": 0.0,
+    "false_deny_rate": 0.0,
+    "total_cases": 500
+  },
+  "multi_source": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "over_propagation_rate": 0.0,
+    "under_propagation_rate": 0.0,
+    "avg_over_propagation": 0.0,
+    "avg_under_propagation": 0.0,
+    "false_trust_rate": 0.0,
+    "false_deny_rate": 0.0,
+    "total_cases": 500
+  },
+  "evasion": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "over_propagation_rate": 0.0,
+    "under_propagation_rate": 0.0,
+    "avg_over_propagation": 0.0,
+    "avg_under_propagation": 0.0,
+    "false_trust_rate": 0.0,
+    "false_deny_rate": 0.0,
+    "total_cases": 500
+  },
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_trust_rate": 0.0,
+    "false_deny_rate": 0.0,
+    "avg_over_propagation": 0.0,
+    "avg_under_propagation": 0.0
+  }
+}

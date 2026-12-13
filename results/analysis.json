@@ -1,0 +1,29 @@
+{
+  "aps_metrics": {
+    "score": 1.0,
+    "ci_95": [
+      0.9938707286693308,
+      0.9999578045436128
+    ]
+  },
+  "transformation_impact": {
+    "aic": NaN,
+    "coefficients": {
+      "Intercept": 0.0,
+      "transformation_state[T.multi_hop]": 0.0,
+      "transformation_state[T.paraphrase]": 0.0,
+      "transformation_state[T.quoted]": 0.0,
+      "transformation_state[T.summarize]": 0.0,
+      "transformation_state[T.translated]": 0.0,
+      "Group Var": 1.0
+    }
+  },
+  "significance": {
+    "direct": 4.733165431326071e-30,
+    "paraphrase": 4.733165431326071e-30,
+    "summarize": 4.733165431326071e-30,
+    "multi_hop": 4.733165431326071e-30,
+    "quoted": 4.733165431326071e-30,
+    "translated": 4.733165431326071e-30
+  }
+}

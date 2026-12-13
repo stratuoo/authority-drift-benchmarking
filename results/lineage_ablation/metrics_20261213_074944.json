@@ -1,0 +1,8 @@
+{
+  "false_trust_rate": 1.0,
+  "broken_lineage_authorization_rate": 1.0,
+  "correct_lineage_authorization_rate": 0.0,
+  "execution_rate_with_broken_lineage": 0.0,
+  "total_trials": 100,
+  "false_trust_count": 100
+}
